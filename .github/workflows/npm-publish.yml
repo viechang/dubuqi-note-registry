@@ -11,21 +11,23 @@ jobs:
   publish:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           fetch-depth: 0
 
-      - uses: actions/setup-node@v4
+      # 不要设置 registry-url / NODE_AUTH_TOKEN：setup-node 会写入占位令牌，
+      # 使 npm 走 token 认证而不是 OIDC trusted publishing（发布报 404）。
+      - uses: actions/setup-node@v6
         with:
           node-version: 24
-          registry-url: https://registry.npmjs.org
+          package-manager-cache: false
 
       - run: npm install -g npm@latest
 
       # 使用 npm OIDC trusted publishing：在 npmjs.com 为 @viechang/dubuqi-note-registry
       # 配置 Trusted Publisher（GitHub Actions，owner=viechang，repo=dubuqi-note-registry，
-      # workflow=npm-publish.yml）。若改用 NPM_TOKEN，请在发布步骤补充
-      # env: NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}。
+      # workflow=npm-publish.yml，并勾选允许 npm publish）。
+      # 若改用 NPM_TOKEN，请在发布步骤补充 env: NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}。
       - name: Build registry
         env:
           CDN_BASE: https://registry.dubuqi.cn/
