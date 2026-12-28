@@ -1,0 +1,18 @@
+# 1.0.0 (2026-12-28)
+
+### Release
+
+* 发布到自有 npm scope `@viechang/extension-univer`（纯 semver `1.0.0`，对应 Dubuqi Note 内置版本 `1.0.0+dbq.1`）
+* 扩展 ID 改为 `@viechang/extension-univer`；包内附上游源码与构建脚本，可独立重建
+
+# 1.0.0+dbq.1 (2026-12-24)
+
+### Features
+
+* **extension-univer:** 基于 Univer 1.7.0 重新实现表格扩展，替代原 Luckysheet 集成
+* 支持公式、数字格式、样式、合并单元格、行列尺寸/隐藏、冻结、多工作表、条件格式、数据验证、筛选、排序、查找替换、超链接、插入图片/形状、批注、表格等能力
+* 兼容读取旧 `.luckysheet` 文件与旧 `link-type="luckysheet"` 链接；保存时同时写回旧格式字段与 `__univer` 无损快照
+* 支持图表：兼容渲染旧文件图表数据，并可插入/删除柱状图、条形图、折线图、面积图、饼图、散点图
+* 支持只读嵌入、编辑弹窗、独立窗口编辑、`Ctrl/Cmd+S` 保存、未保存关闭确认、深色模式与多语言界面
+* 文件树目录右键菜单新增“创建 Univer 文件”，默认生成 `.univer` 文件
+* 原 `@yank-note/extension-luckysheet` 扩展标记为退役，不再显示在扩展库中
