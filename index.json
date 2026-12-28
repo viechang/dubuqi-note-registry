@@ -4,13 +4,19 @@
       "url": "https://github.com/viechang/dubuqi-note-extension/issues"
     },
     "dist": {
-      "shasum": "efeb090f6b1b0e3ac50a92852bcf5bf17848d91f",
-      "tarball": "https://registry.npmjs.org/@viechang/extension-reveal-js/-/extension-reveal-js-1.10.0.tgz",
-      "integrity": "sha512-ve0o2gkUdwlJJ59x64Re38uThehAV24TSiaCQ+f3lqN8fQq88LFfxyjyjNM2Zt27E/A7i6I3WafMyp4sv5Qpvw==",
+      "shasum": "75bb43e3b56dd7bd009268e609f2afe042db1215",
+      "tarball": "https://registry.npmjs.org/@viechang/extension-reveal-js/-/extension-reveal-js-1.10.1.tgz",
       "fileCount": 33,
-      "unpackedSize": 3804088
+      "integrity": "sha512-t+6d5oFfiw5GIGt6moZjHiXrOgi2Gkj+Wn4XvZp9HYaF7p2SwDcp0aZ+UKrPuOliKmwmrnLTlyDyE5oEjF5RWA==",
+      "attestations": {
+        "url": "https://registry.npmjs.org/-/npm/v1/attestations/@viechang%2fextension-reveal-js@1.10.1",
+        "provenance": {
+          "predicateType": "https://slsa.dev/provenance/v1"
+        }
+      },
+      "unpackedSize": 3804254
     },
-    "icon": "https://registry.dubuqi.cn/cdn/@viechang/extension-reveal-js/1.10.0/icon.svg",
+    "icon": "https://registry.dubuqi.cn/cdn/@viechang/extension-reveal-js/1.10.1/icon.svg",
     "main": "./dist/index.js",
     "name": "@viechang/extension-reveal-js",
     "style": "./dist/style.css",
@@ -21,9 +27,9 @@
       "node": ">=18.20.2",
       "yank-note": "^3.64.1"
     },
-    "gitHead": "e8b603da96ff8a074783a4715fe4279bd35b323d",
+    "gitHead": "21c1df6b1ba9eaf24aa1e0f394e40ae46364513b",
     "license": "AGPL-3.0",
-    "version": "1.10.0",
+    "version": "1.10.1",
     "homepage": "https://github.com/viechang/dubuqi-note-extension/tree/main/packages/extension-reveal-js",
     "repository": {
       "url": "git+https://github.com/viechang/dubuqi-note-extension.git",
@@ -47,8 +53,8 @@
     },
     "description_ZH-CN": "Reveal.js 集成",
     "displayName_ZH-CN": "Reveal.js",
-    "readmeUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-reveal-js/1.10.0/README.md",
-    "changelogUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-reveal-js/1.10.0/CHANGELOG.md",
+    "readmeUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-reveal-js/1.10.1/README.md",
+    "changelogUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-reveal-js/1.10.1/CHANGELOG.md",
     "origin": "registry"
   },
   {
@@ -56,13 +62,19 @@
       "url": "https://github.com/viechang/dubuqi-note-extension/issues"
     },
     "dist": {
-      "shasum": "36b51b30ac68a21e16acd5e9c47e1f091d5709db",
-      "tarball": "https://registry.npmjs.org/@viechang/extension-sublime-merge/-/extension-sublime-merge-1.6.0.tgz",
-      "integrity": "sha512-A1DgW/W7t9m8xxtLG/lKIyb2UlRi6f6HllL8JY+srvM2YVn9sH1dqOB7fdtUw48Vq4VlAZx3vPTNCSjldwdTVw==",
+      "shasum": "0c0a2541214d547f0e2ee23b5768edbf3f296d4d",
+      "tarball": "https://registry.npmjs.org/@viechang/extension-sublime-merge/-/extension-sublime-merge-1.6.1.tgz",
       "fileCount": 7,
-      "unpackedSize": 67778
+      "integrity": "sha512-xvfqaHsfnnHEKz7cU89uOVqulXS0yxe67p3Crd2qY55F4sPyeKrgpoHOJVLP/wq+aqq58y1/f+nrE9/14XtlVA==",
+      "attestations": {
+        "url": "https://registry.npmjs.org/-/npm/v1/attestations/@viechang%2fextension-sublime-merge@1.6.1",
+        "provenance": {
+          "predicateType": "https://slsa.dev/provenance/v1"
+        }
+      },
+      "unpackedSize": 67943
     },
-    "icon": "https://registry.dubuqi.cn/cdn/@viechang/extension-sublime-merge/1.6.0/icon.png",
+    "icon": "https://registry.dubuqi.cn/cdn/@viechang/extension-sublime-merge/1.6.1/icon.png",
     "main": "./dist/index.js",
     "name": "@viechang/extension-sublime-merge",
     "author": {
@@ -72,9 +84,9 @@
       "node": ">=18.20.2",
       "yank-note": "^3.59.1"
     },
-    "gitHead": "e8b603da96ff8a074783a4715fe4279bd35b323d",
+    "gitHead": "21c1df6b1ba9eaf24aa1e0f394e40ae46364513b",
     "license": "AGPL-3.0",
-    "version": "1.6.0",
+    "version": "1.6.1",
     "homepage": "https://github.com/viechang/dubuqi-note-extension/tree/main/packages/extension-sublime-merge",
     "repository": {
       "url": "git+https://github.com/viechang/dubuqi-note-extension.git",
@@ -98,8 +110,8 @@
     },
     "description_ZH-CN": "Sublime Merge 和 Yank Note 的集成",
     "displayName_ZH-CN": "Sublime Merge",
-    "readmeUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-sublime-merge/1.6.0/README.md",
-    "changelogUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-sublime-merge/1.6.0/CHANGELOG.md",
+    "readmeUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-sublime-merge/1.6.1/README.md",
+    "changelogUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-sublime-merge/1.6.1/CHANGELOG.md",
     "origin": "registry"
   },
   {
@@ -107,13 +119,19 @@
       "url": "https://github.com/viechang/dubuqi-note-extension/issues"
     },
     "dist": {
-      "shasum": "e247a3ae6b65e87fb31789288391b3264ef75e84",
-      "tarball": "https://registry.npmjs.org/@viechang/extension-spellchecker/-/extension-spellchecker-1.0.8.tgz",
-      "integrity": "sha512-OeF/Mtjz+i3r1CPdmCqFfn6XqXVSjOlTCddog0GHFISWPAyjcfno4p8DjFTSyW19Jos7DH+qr91kbQVcsTbJHQ==",
+      "shasum": "8ef52c17bf108893907af68c73057b5a34cc0698",
+      "tarball": "https://registry.npmjs.org/@viechang/extension-spellchecker/-/extension-spellchecker-1.0.9.tgz",
       "fileCount": 10,
-      "unpackedSize": 1352607
+      "integrity": "sha512-cSVM9siwnJ7+rJ2OK78uIP70Y+0A+qDHgcIteEpizZwZKpMtEqWG1HPD7xa1DdfzkCz9YodSf6YFueOIIS2CeQ==",
+      "attestations": {
+        "url": "https://registry.npmjs.org/-/npm/v1/attestations/@viechang%2fextension-spellchecker@1.0.9",
+        "provenance": {
+          "predicateType": "https://slsa.dev/provenance/v1"
+        }
+      },
+      "unpackedSize": 1352772
     },
-    "icon": "https://registry.dubuqi.cn/cdn/@viechang/extension-spellchecker/1.0.8/icon.svg",
+    "icon": "https://registry.dubuqi.cn/cdn/@viechang/extension-spellchecker/1.0.9/icon.svg",
     "main": "./dist/index.js",
     "name": "@viechang/extension-spellchecker",
     "author": {
@@ -123,9 +141,9 @@
       "node": ">=18.20.2",
       "yank-note": "^3.79.0"
     },
-    "gitHead": "e8b603da96ff8a074783a4715fe4279bd35b323d",
+    "gitHead": "d1e08b2fb01c728b9f9dd0df229fb72a2f377c06",
     "license": "AGPL-3.0",
-    "version": "1.0.8",
+    "version": "1.0.9",
     "homepage": "https://github.com/viechang/dubuqi-note-extension/tree/main/packages/extension-spellchecker",
     "repository": {
       "url": "git+https://github.com/viechang/dubuqi-note-extension.git",
@@ -149,8 +167,8 @@
     },
     "description_ZH-CN": "检查编辑器中的拼写",
     "displayName_ZH-CN": "拼写检查",
-    "readmeUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-spellchecker/1.0.8/README.md",
-    "changelogUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-spellchecker/1.0.8/CHANGELOG.md",
+    "readmeUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-spellchecker/1.0.9/README.md",
+    "changelogUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-spellchecker/1.0.9/CHANGELOG.md",
     "origin": "registry"
   },
   {
@@ -158,13 +176,19 @@
       "url": "https://github.com/viechang/dubuqi-note-extension/issues"
     },
     "dist": {
-      "shasum": "0cee68fee9b14588524e7f04d70dc3a2061c5506",
-      "tarball": "https://registry.npmjs.org/@viechang/extension-univer/-/extension-univer-1.0.0.tgz",
-      "integrity": "sha512-17rDSwl3DNsHNjT+9uaDc6hvSVKg4KlgLyu528II5J4C+Lm5rloYVX5IsFJuFCNfUXX9AQV9SJkCrAjvW7i88w==",
+      "shasum": "1a583cba9399a2d2d9ca89003a585f394a1bd27a",
+      "tarball": "https://registry.npmjs.org/@viechang/extension-univer/-/extension-univer-1.0.1.tgz",
       "fileCount": 11,
-      "unpackedSize": 18538752
+      "integrity": "sha512-ddCGd36b+WvlWmoNfamefiooSKMb9qLGjI45aTpowvSt9QzIgsIR68SFQkVkn51tLhaeqkYm60QPh6bQX4FPCQ==",
+      "attestations": {
+        "url": "https://registry.npmjs.org/-/npm/v1/attestations/@viechang%2fextension-univer@1.0.1",
+        "provenance": {
+          "predicateType": "https://slsa.dev/provenance/v1"
+        }
+      },
+      "unpackedSize": 18538917
     },
-    "icon": "https://registry.dubuqi.cn/cdn/@viechang/extension-univer/1.0.0/icon.png",
+    "icon": "https://registry.dubuqi.cn/cdn/@viechang/extension-univer/1.0.1/icon.png",
     "main": "./dist/index.js",
     "name": "@viechang/extension-univer",
     "style": "./dist/style.css",
@@ -175,9 +199,9 @@
       "node": ">=18.20.2",
       "yank-note": "^3.29.0"
     },
-    "gitHead": "e8b603da96ff8a074783a4715fe4279bd35b323d",
+    "gitHead": "21c1df6b1ba9eaf24aa1e0f394e40ae46364513b",
     "license": "AGPL-3.0",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "homepage": "https://github.com/viechang/dubuqi-note-extension/tree/main/packages/extension-univer",
     "repository": {
       "url": "git+https://github.com/viechang/dubuqi-note-extension.git",
@@ -198,8 +222,8 @@
     },
     "description_ZH-CN": "Univer 表格集成",
     "displayName_ZH-CN": "Univer 表格",
-    "readmeUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-univer/1.0.0/README.md",
-    "changelogUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-univer/1.0.0/CHANGELOG.md",
+    "readmeUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-univer/1.0.1/README.md",
+    "changelogUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-univer/1.0.1/CHANGELOG.md",
     "origin": "registry"
   },
   {
@@ -207,13 +231,19 @@
       "url": "https://github.com/viechang/dubuqi-note-extension/issues"
     },
     "dist": {
-      "shasum": "4202bbfe272470ae24b9639ddf475f16ef73046b",
-      "tarball": "https://registry.npmjs.org/@viechang/extension-repl/-/extension-repl-1.4.0.tgz",
-      "integrity": "sha512-3FgDlhdRN7D2PMF2MdBXGHO/gTmc6zEt/83Y+PmgJS1L2/0VrC57ZZxApwMuGBEeqIIWnixexfxY+3g407Gvlw==",
+      "shasum": "880b3ed09b7109ccb0d032fcbd9a0546c111e1fb",
+      "tarball": "https://registry.npmjs.org/@viechang/extension-repl/-/extension-repl-1.4.1.tgz",
       "fileCount": 15,
-      "unpackedSize": 5442576
+      "integrity": "sha512-Nl0qOOXb037+q+ovIK4STXc8anyZWdYrUfcH6WJD58iDg5dcNkooqgWzSYyhXxHAXmoXR5inviMxYSwNOwix0Q==",
+      "attestations": {
+        "url": "https://registry.npmjs.org/-/npm/v1/attestations/@viechang%2fextension-repl@1.4.1",
+        "provenance": {
+          "predicateType": "https://slsa.dev/provenance/v1"
+        }
+      },
+      "unpackedSize": 5442701
     },
-    "icon": "https://registry.dubuqi.cn/cdn/@viechang/extension-repl/1.4.0/icon.svg",
+    "icon": "https://registry.dubuqi.cn/cdn/@viechang/extension-repl/1.4.1/icon.svg",
     "main": "./main/index.js",
     "name": "@viechang/extension-repl",
     "author": {
@@ -223,9 +253,9 @@
       "node": ">=18.20.2",
       "yank-note": "^3.66.0"
     },
-    "gitHead": "e8b603da96ff8a074783a4715fe4279bd35b323d",
+    "gitHead": "21c1df6b1ba9eaf24aa1e0f394e40ae46364513b",
     "license": "AGPL-3.0",
-    "version": "1.4.0",
+    "version": "1.4.1",
     "homepage": "https://github.com/viechang/dubuqi-note-extension/tree/main/packages/extension-repl",
     "keywords": [],
     "repository": {
@@ -250,8 +280,8 @@
     },
     "description_ZH-CN": "在 Dubuqi Note 中构建并运行 Vue 交互式小工具",
     "displayName_ZH-CN": "Vue Repl",
-    "readmeUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-repl/1.4.0/README.md",
-    "changelogUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-repl/1.4.0/CHANGELOG.md",
+    "readmeUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-repl/1.4.1/README.md",
+    "changelogUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-repl/1.4.1/CHANGELOG.md",
     "origin": "registry"
   }
 ]

@@ -10,7 +10,7 @@ Open git repository, file history in sublime merge by right click.
 
 ## Screenshots
 
-![image](https://registry.dubuqi.cn/cdn/@viechang/extension-sublime-merge/1.6.0/167248107-a8106dad-7357-4748-837e-1befce2b935d.png)
+![image](https://registry.dubuqi.cn/cdn/@viechang/extension-sublime-merge/1.6.1/167248107-a8106dad-7357-4748-837e-1befce2b935d.png)
 
 ## Dubuqi Note 补充说明
 

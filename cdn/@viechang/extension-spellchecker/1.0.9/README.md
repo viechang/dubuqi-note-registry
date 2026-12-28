@@ -6,7 +6,7 @@
 
 This extension uses the [hunspell-asm](https://github.com/kwonoj/hunspell-asm) and [monaco-spellchecker](https://github.com/purocean/monaco-spellchecker) libraries to provide spellchecking capabilities in the editor.
 
-![image](https://registry.dubuqi.cn/cdn/@viechang/extension-spellchecker/1.0.8/63075228-b09f-492f-a6fe-14acb82ee0a5.png)
+![image](https://registry.dubuqi.cn/cdn/@viechang/extension-spellchecker/1.0.9/63075228-b09f-492f-a6fe-14acb82ee0a5.png)
 
 ## Enable or disable spellchecking
 
@@ -18,7 +18,7 @@ This extension uses the [hunspell-asm](https://github.com/kwonoj/hunspell-asm) a
 - The default language is English, but you can change it by setting.
 - 默认语言是英语，但你可以通过设置来更改。
 
-![image](https://registry.dubuqi.cn/cdn/@viechang/extension-spellchecker/1.0.8/3bde2f91-e338-4e28-8236-867f21192970.png)
+![image](https://registry.dubuqi.cn/cdn/@viechang/extension-spellchecker/1.0.9/3bde2f91-e338-4e28-8236-867f21192970.png)
 
 1. Download the dictionary file `.dic` and `.aff` from Web (e.g. https://github.com/wooorm/dictionaries/tree/main/dictionaries)
 2. Put the dictionary file to the `<home>/yank-note/data/@yank-note$extension-spellchecker` directory

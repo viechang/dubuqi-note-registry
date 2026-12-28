@@ -7,7 +7,7 @@
 This extension integrates [Reveal.js](https://revealjs.com/) into Dubuqi Note (based on Yank Note).
 
 ## Screenshots
-![image](https://registry.dubuqi.cn/cdn/@viechang/extension-reveal-js/1.10.0/178923561-85fa9fb0-d997-4dcd-bc33-48713cecf01f.png)
+![image](https://registry.dubuqi.cn/cdn/@viechang/extension-reveal-js/1.10.1/178923561-85fa9fb0-d997-4dcd-bc33-48713cecf01f.png)
 
 ## Usage
 

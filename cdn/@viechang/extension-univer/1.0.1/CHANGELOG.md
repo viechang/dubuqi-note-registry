@@ -1,3 +1,9 @@
+# 1.0.1 (2026-12-28)
+
+### Release
+
+* 补丁发布：验证 npm OIDC Trusted Publisher（GitHub Actions `publish.yml`）自动发布与 provenance；无功能变更
+
 # 1.0.0 (2026-12-28)
 
 ### Release
