@@ -35,12 +35,12 @@ npm run verify   # 校验 index.json / cdn 与 extensions.json 一致
 
 环境变量：
 
-- `CDN_BASE`：静态资源基址，默认 `https://viechang.github.io/dubuqi-note-registry/`（末尾斜杠会自动补齐）；
+- `CDN_BASE`：静态资源基址，默认 `https://registry.dubuqi.cn/`（末尾斜杠会自动补齐）；
 - `SYNC_NPMMIRROR=1`：构建后触发 npmmirror 同步（默认关闭）。
 
 ## 静态资源与 npm 包
 
-- GitHub Pages：`https://viechang.github.io/dubuqi-note-registry/`（仓库 Settings → Pages → Deploy from a branch → `main` / root）；
+- GitHub Pages：`https://registry.dubuqi.cn/`（仓库 Settings → Pages → Deploy from a branch → `main` / root）；
 - npm 包：`@viechang/dubuqi-note-registry`（`files: ["index.json"]`，`main: "index.json"`）；
 - 发布流程：`.github/workflows/npm-publish.yml`（`workflow_dispatch`：构建 → 校验 → 提交 `index.json`/`cdn/` → `npm version patch` → 推送 → `npm publish --provenance`）。
 

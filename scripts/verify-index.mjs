@@ -13,7 +13,7 @@ const check = (condition, message) => {
   if (!condition) errors.push(message)
 }
 
-const CDN_BASE = (process.env.CDN_BASE || 'https://viechang.github.io/dubuqi-note-registry/').replace(/\/?$/, '/')
+const CDN_BASE = (process.env.CDN_BASE || 'https://registry.dubuqi.cn/').replace(/\/?$/, '/')
 const extensions = JSON.parse(fs.readFileSync(path.join(root, 'extensions.json'), 'utf8'))
 const indexFile = path.join(root, 'index.json')
 if (!fs.existsSync(indexFile)) {

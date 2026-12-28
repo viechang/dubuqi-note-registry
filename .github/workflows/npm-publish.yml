@@ -28,7 +28,7 @@ jobs:
       # env: NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}。
       - name: Build registry
         env:
-          CDN_BASE: https://viechang.github.io/dubuqi-note-registry/
+          CDN_BASE: https://registry.dubuqi.cn/
         run: |
           npm run build
           npm run verify

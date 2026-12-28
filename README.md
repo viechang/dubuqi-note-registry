@@ -35,12 +35,12 @@ npm run verify   # verify index.json / cdn against extensions.json
 
 Environment variables:
 
-- `CDN_BASE`: static asset base URL, default `https://viechang.github.io/dubuqi-note-registry/`;
+- `CDN_BASE`: static asset base URL, default `https://registry.dubuqi.cn/`;
 - `SYNC_NPMMIRROR=1`: trigger npmmirror sync after build (disabled by default).
 
 ## Static assets and npm package
 
-- GitHub Pages: `https://viechang.github.io/dubuqi-note-registry/` (Settings → Pages → Deploy from a branch → `main` / root);
+- GitHub Pages: `https://registry.dubuqi.cn/` (Settings → Pages → Deploy from a branch → `main` / root);
 - npm package: `@viechang/dubuqi-note-registry` (`files: ["index.json"]`, `main: "index.json"`);
 - Publish workflow: `.github/workflows/npm-publish.yml` (`workflow_dispatch`: build → verify → commit `index.json`/`cdn/` → `npm version patch` → push → `npm publish --provenance`).
 

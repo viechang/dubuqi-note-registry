@@ -5,7 +5,7 @@
  * 并生成 index.json。
  *
  * 环境变量：
- * - CDN_BASE：静态资源基址，默认 https://viechang.github.io/dubuqi-note-registry/
+ * - CDN_BASE：静态资源基址，默认 https://registry.dubuqi.cn/
  * - SYNC_NPMMIRROR=1：构建后触发 npmmirror 同步（默认关闭）
  *
  * 用法：node build.js
@@ -15,7 +15,7 @@ const path = require('node:path')
 
 const { official = [], registry = [] } = require('./extensions.json')
 
-const CDN_BASE = (process.env.CDN_BASE || 'https://viechang.github.io/dubuqi-note-registry/').replace(/\/?$/, '/')
+const CDN_BASE = (process.env.CDN_BASE || 'https://registry.dubuqi.cn/').replace(/\/?$/, '/')
 const JSDELIVR_NPM = 'https://fastly.jsdelivr.net/npm/'
 const UNPKG_NPM = 'https://unpkg.com/'
 const IMAGE_HOSTS = ['github.com', 'githubusercontent.com', 'user-images.githubusercontent.com']

@@ -10,7 +10,7 @@
       "fileCount": 33,
       "unpackedSize": 3804088
     },
-    "icon": "https://viechang.github.io/dubuqi-note-registry/cdn/@viechang/extension-reveal-js/1.10.0/icon.svg",
+    "icon": "https://registry.dubuqi.cn/cdn/@viechang/extension-reveal-js/1.10.0/icon.svg",
     "main": "./dist/index.js",
     "name": "@viechang/extension-reveal-js",
     "style": "./dist/style.css",
@@ -47,8 +47,8 @@
     },
     "description_ZH-CN": "Reveal.js 集成",
     "displayName_ZH-CN": "Reveal.js",
-    "readmeUrl": "https://viechang.github.io/dubuqi-note-registry/cdn/@viechang/extension-reveal-js/1.10.0/README.md",
-    "changelogUrl": "https://viechang.github.io/dubuqi-note-registry/cdn/@viechang/extension-reveal-js/1.10.0/CHANGELOG.md",
+    "readmeUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-reveal-js/1.10.0/README.md",
+    "changelogUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-reveal-js/1.10.0/CHANGELOG.md",
     "origin": "registry"
   },
   {
@@ -62,7 +62,7 @@
       "fileCount": 7,
       "unpackedSize": 67778
     },
-    "icon": "https://viechang.github.io/dubuqi-note-registry/cdn/@viechang/extension-sublime-merge/1.6.0/icon.png",
+    "icon": "https://registry.dubuqi.cn/cdn/@viechang/extension-sublime-merge/1.6.0/icon.png",
     "main": "./dist/index.js",
     "name": "@viechang/extension-sublime-merge",
     "author": {
@@ -98,8 +98,8 @@
     },
     "description_ZH-CN": "Sublime Merge 和 Yank Note 的集成",
     "displayName_ZH-CN": "Sublime Merge",
-    "readmeUrl": "https://viechang.github.io/dubuqi-note-registry/cdn/@viechang/extension-sublime-merge/1.6.0/README.md",
-    "changelogUrl": "https://viechang.github.io/dubuqi-note-registry/cdn/@viechang/extension-sublime-merge/1.6.0/CHANGELOG.md",
+    "readmeUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-sublime-merge/1.6.0/README.md",
+    "changelogUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-sublime-merge/1.6.0/CHANGELOG.md",
     "origin": "registry"
   },
   {
@@ -113,7 +113,7 @@
       "fileCount": 10,
       "unpackedSize": 1352607
     },
-    "icon": "https://viechang.github.io/dubuqi-note-registry/cdn/@viechang/extension-spellchecker/1.0.8/icon.svg",
+    "icon": "https://registry.dubuqi.cn/cdn/@viechang/extension-spellchecker/1.0.8/icon.svg",
     "main": "./dist/index.js",
     "name": "@viechang/extension-spellchecker",
     "author": {
@@ -149,8 +149,8 @@
     },
     "description_ZH-CN": "检查编辑器中的拼写",
     "displayName_ZH-CN": "拼写检查",
-    "readmeUrl": "https://viechang.github.io/dubuqi-note-registry/cdn/@viechang/extension-spellchecker/1.0.8/README.md",
-    "changelogUrl": "https://viechang.github.io/dubuqi-note-registry/cdn/@viechang/extension-spellchecker/1.0.8/CHANGELOG.md",
+    "readmeUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-spellchecker/1.0.8/README.md",
+    "changelogUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-spellchecker/1.0.8/CHANGELOG.md",
     "origin": "registry"
   },
   {
@@ -164,7 +164,7 @@
       "fileCount": 11,
       "unpackedSize": 18538752
     },
-    "icon": "https://viechang.github.io/dubuqi-note-registry/cdn/@viechang/extension-univer/1.0.0/icon.png",
+    "icon": "https://registry.dubuqi.cn/cdn/@viechang/extension-univer/1.0.0/icon.png",
     "main": "./dist/index.js",
     "name": "@viechang/extension-univer",
     "style": "./dist/style.css",
@@ -198,8 +198,8 @@
     },
     "description_ZH-CN": "Univer 表格集成",
     "displayName_ZH-CN": "Univer 表格",
-    "readmeUrl": "https://viechang.github.io/dubuqi-note-registry/cdn/@viechang/extension-univer/1.0.0/README.md",
-    "changelogUrl": "https://viechang.github.io/dubuqi-note-registry/cdn/@viechang/extension-univer/1.0.0/CHANGELOG.md",
+    "readmeUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-univer/1.0.0/README.md",
+    "changelogUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-univer/1.0.0/CHANGELOG.md",
     "origin": "registry"
   },
   {
@@ -213,7 +213,7 @@
       "fileCount": 15,
       "unpackedSize": 5442576
     },
-    "icon": "https://viechang.github.io/dubuqi-note-registry/cdn/@viechang/extension-repl/1.4.0/icon.svg",
+    "icon": "https://registry.dubuqi.cn/cdn/@viechang/extension-repl/1.4.0/icon.svg",
     "main": "./main/index.js",
     "name": "@viechang/extension-repl",
     "author": {
@@ -250,8 +250,8 @@
     },
     "description_ZH-CN": "在 Dubuqi Note 中构建并运行 Vue 交互式小工具",
     "displayName_ZH-CN": "Vue Repl",
-    "readmeUrl": "https://viechang.github.io/dubuqi-note-registry/cdn/@viechang/extension-repl/1.4.0/README.md",
-    "changelogUrl": "https://viechang.github.io/dubuqi-note-registry/cdn/@viechang/extension-repl/1.4.0/CHANGELOG.md",
+    "readmeUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-repl/1.4.0/README.md",
+    "changelogUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-repl/1.4.0/CHANGELOG.md",
     "origin": "registry"
   }
 ]
