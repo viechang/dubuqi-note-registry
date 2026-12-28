@@ -40,7 +40,7 @@ npm run verify   # 校验 index.json / cdn 与 extensions.json 一致
 
 ## 静态资源与 npm 包
 
-- GitHub Pages：`https://registry.dubuqi.cn/`（仓库 Settings → Pages → Deploy from a branch → `main` / root）；
+- GitHub Pages：`https://registry.dubuqi.cn/`（仓库 Settings → Pages → Deploy from a branch → `main` / root；自定义域名 `registry.dubuqi.cn` 由仓库根 `CNAME` 声明，DNS 添加 `registry` 的 CNAME 记录指向 `viechang.github.io`，HTTPS 证书由 GitHub Pages 自动签发）；
 - npm 包：`@viechang/dubuqi-note-registry`（`files: ["index.json"]`，`main: "index.json"`）；
 - 发布流程：`.github/workflows/npm-publish.yml`（`workflow_dispatch`：构建 → 校验 → 提交 `index.json`/`cdn/` → `npm version patch` → 推送 → `npm publish --provenance`）。
 

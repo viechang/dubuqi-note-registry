@@ -40,7 +40,7 @@ Environment variables:
 
 ## Static assets and npm package
 
-- GitHub Pages: `https://registry.dubuqi.cn/` (Settings → Pages → Deploy from a branch → `main` / root);
+- GitHub Pages: `https://registry.dubuqi.cn/` (Settings → Pages → Deploy from a branch → `main` / root; custom domain `registry.dubuqi.cn` via repo `CNAME`, DNS `registry` CNAME → `viechang.github.io`; HTTPS certificate issued by GitHub Pages);
 - npm package: `@viechang/dubuqi-note-registry` (`files: ["index.json"]`, `main: "index.json"`);
 - Publish workflow: `.github/workflows/npm-publish.yml` (`workflow_dispatch`: build → verify → commit `index.json`/`cdn/` → `npm version patch` → push → `npm publish --provenance`).
 
