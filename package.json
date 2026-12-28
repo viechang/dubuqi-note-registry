@@ -1,6 +1,6 @@
 {
   "name": "@viechang/dubuqi-note-registry",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Dubuqi Note Extension Registry",
   "main": "index.json",
   "repository": {
