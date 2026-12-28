@@ -1,0 +1,57 @@
+name: Build and Publish Registry
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  id-token: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          registry-url: https://registry.npmjs.org
+
+      - run: npm install -g npm@latest
+
+      # 使用 npm OIDC trusted publishing：在 npmjs.com 为 @viechang/dubuqi-note-registry
+      # 配置 Trusted Publisher（GitHub Actions，owner=viechang，repo=dubuqi-note-registry，
+      # workflow=npm-publish.yml）。若改用 NPM_TOKEN，请在发布步骤补充
+      # env: NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}。
+      - name: Build registry
+        env:
+          CDN_BASE: https://viechang.github.io/dubuqi-note-registry/
+        run: |
+          npm run build
+          npm run verify
+
+      - name: Commit generated index.json and cdn
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.json cdn
+          if git diff --cached --quiet; then
+            echo "No generated changes"
+          else
+            git commit -m "chore: update index.json"
+            git push
+          fi
+
+      - name: Bump registry version and publish
+        run: |
+          set -euo pipefail
+          npm version patch -m "chore(release): registry v%s"
+          git push --follow-tags
+          npm publish --access public --provenance
+
+      - name: Sync npmmirror (optional)
+        run: |
+          curl -fsS -X PUT "https://registry-direct.npmmirror.com/@viechang%2Fdubuqi-note-registry/sync?sync_upstream=true" || true

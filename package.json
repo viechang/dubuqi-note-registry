@@ -1,0 +1,28 @@
+{
+  "name": "@viechang/dubuqi-note-registry",
+  "version": "1.0.0",
+  "description": "Dubuqi Note Extension Registry",
+  "main": "index.json",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/viechang/dubuqi-note-registry.git"
+  },
+  "author": {
+    "name": "Dubuqi Note"
+  },
+  "license": "MIT",
+  "private": false,
+  "files": [
+    "index.json"
+  ],
+  "scripts": {
+    "build": "node build.js",
+    "verify": "node scripts/verify-index.mjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "official": [],
+  "registry": [
+    { "id": "@viechang/extension-reveal-js", "version": "1.10.0" },
+    { "id": "@viechang/extension-sublime-merge", "version": "1.6.0" },
+    { "id": "@viechang/extension-spellchecker", "version": "1.0.8" },
+    { "id": "@viechang/extension-univer", "version": "1.0.0" },
+    { "id": "@viechang/extension-repl", "version": "1.4.0" }
+  ]
+}
