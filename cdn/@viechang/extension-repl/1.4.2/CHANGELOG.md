@@ -1,3 +1,10 @@
+# 1.4.2 (2027-01-01)
+
+### Fixes
+
+* 适配宿主 `ctx.i18n.createI18n` API 收敛：`registerDocCategory` 的 `displayName` 改用 `i18n.t('vue-file')` 返回真实字符串，消除 `register` 中 `i18n.$$t is not a function` 导致的注册中断
+* 补充 `verify-dist` 产物禁用 `$$t` 断言；在 P3 新宿主姿态下实测 `/extensions/` 自定义编辑器 iframe 与沙箱预览隔离链可正常加载
+
 # 1.4.1 (2026-12-28)
 
 ### Release

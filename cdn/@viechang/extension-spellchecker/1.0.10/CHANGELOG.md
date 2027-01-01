@@ -1,3 +1,10 @@
+# 1.0.10 (2027-01-01)
+
+### Fixes
+
+* 适配宿主 `ctx.i18n.createI18n` API 收敛（L-01 移除返回伪字符串对象的 `$$t`）：设置 schema 标题与描述改用 `i18n.t(...)` 返回真实字符串，修复 `register` 阶段 `$$t is not a function` 导致设置项注册中断的存量断代问题
+* 已在 P3 新宿主姿态（`webSecurity: true` + 强制 CSP + `sandbox: true`）下真机验证同源 module Worker 与词典加载正常，`verify-dist` 新增产物禁用 `$$t` 校验
+
 # 1.0.9 (2026-12-28)
 
 ### Release

@@ -1,3 +1,11 @@
+# 1.10.2 (2027-01-01)
+
+### Fixes
+
+* 适配 Dubuqi Note P3 强制 CSP（`script-src 'self'` 无 `unsafe-inline`）：`buildHTML` 移除内联 `<script> initReveal() </script>`，演示/新窗口与打印改由父窗口在子文档与外链库就绪后统一调用 `processReveal` 初始化（与预览共用初始化链），不再依赖子窗口内联脚本或 `onload` 注入时序
+* 默认不再加载 Reveal 官方 `math.js` 插件（其默认从 jsdelivr CDN 拉取 KaTeX/MathJax 脚本与 CSS，在 P3 `script-src 'self'` / `connect-src` 下被拦）；公式使用内核 Markdown KaTeX 已预渲染的 `.katex` HTML，独立 HTML 导出同样去掉远端数学插件引用以支持纯离线打开
+* 新增 `helper` 单测覆盖零内联脚本构建、父窗口初始化演示窗口与导出 HTML 无 CDN 数学加载器
+
 # 1.10.1 (2026-12-28)
 
 ### Release

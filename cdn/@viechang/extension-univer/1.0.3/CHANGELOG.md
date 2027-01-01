@@ -1,3 +1,17 @@
+# 1.0.3 (2027-01-01)
+
+### Fixes
+
+* 适配 Dubuqi Note P3 强制 CSP（script-src self 无 unsafe-inline）：嵌入页配置由内联可执行脚本改为 application/json 非执行数据块，运行时读取并解析 JSON 块，严格 CSP 下可正常启动 Univer 表格
+* 包含 1.0.2 的 Electron 46 pagehide 监听兼容；修正单测中残留的旧扩展资源路径断言，补充 JSON 配置块解析与生成 HTML 往返单测
+
+# 1.0.2 (2026-12-30)
+
+### Release
+
+* 兼容 Electron 46：构建时将 Univer @univerjs/ui 关闭服务的 unload 监听迁移为 pagehide，避免 --url-mode=dev/prod 的 http 页面下关闭回调失效
+* 产物校验新增 unload / pagehide 监听断言
+
 # 1.0.1 (2026-12-28)
 
 ### Release

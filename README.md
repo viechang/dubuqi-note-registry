@@ -18,11 +18,20 @@ Currently listed (all `origin: "registry"`):
 
 | Package | Version |
 |---|---|
-| `@viechang/extension-reveal-js` | `1.10.0` |
-| `@viechang/extension-sublime-merge` | `1.6.0` |
-| `@viechang/extension-spellchecker` | `1.0.8` |
-| `@viechang/extension-univer` | `1.0.0` |
-| `@viechang/extension-repl` | `1.4.0` |
+| `@viechang/extension-univer` | `1.0.3` |
+| `@viechang/extension-sublime-merge` | `1.6.2` |
+| `@viechang/extension-spellchecker` | `1.0.10` |
+| `@viechang/extension-reveal-js` | `1.10.2` |
+| `@viechang/extension-repl` | `1.4.2` |
+| `@viechang/extension-background` | `1.0.4` |
+| `@viechang/extension-milkdown` | `1.2.3` |
+| `@viechang/extension-drawio` | `2.7.1` |
+| `@viechang/extension-excalidraw` | `1.7.5` |
+| `@viechang/extension-git-push` | `1.5.1` |
+| `@viechang/extension-kroki` | `1.2.1` |
+| `@viechang/extension-markmap` | `1.8.1` |
+| `@viechang/extension-openai` | `1.7.3` |
+| `@viechang/extension-snippet` | `1.0.4` |
 
 ## Build and verify
 

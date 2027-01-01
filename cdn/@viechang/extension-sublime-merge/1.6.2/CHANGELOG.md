@@ -1,3 +1,10 @@
+# 1.6.2 (2027-01-01)
+
+### Fixes
+
+* 适配宿主 `ctx.i18n.createI18n` API 收敛：命令路径设置项标题改用 `i18n.t('smerge-command-path')` 返回真实字符串，修复 `register` 早期抛 `i18n.$$t is not a function` 导致后续动作/右键菜单注册全部中断的问题
+* 补充 `verify-dist` 产物禁用 `$$t` 断言；验证 `__YN_BRIDGE__.extension.openInSublimeMerge` 窄桥与动作注册在 P3 新宿主姿态下正常
+
 # 1.6.1 (2026-12-28)
 
 ### Release

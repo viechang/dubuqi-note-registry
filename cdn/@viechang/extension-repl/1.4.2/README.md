@@ -6,8 +6,8 @@
 
 Build and run Vue interactive apps in Yank Note.
 
-![img](https://registry.dubuqi.cn/cdn/@viechang/extension-repl/1.4.1/0dfa2071-5651-4d43-a4a8-f3c031dba6fe.png)
-![image](https://registry.dubuqi.cn/cdn/@viechang/extension-repl/1.4.1/162cc1cc-573f-463a-a092-72f206f9619d.png)
+![img](https://registry.dubuqi.cn/cdn/@viechang/extension-repl/1.4.2/0dfa2071-5651-4d43-a4a8-f3c031dba6fe.png)
+![image](https://registry.dubuqi.cn/cdn/@viechang/extension-repl/1.4.2/162cc1cc-573f-463a-a092-72f206f9619d.png)
 
 ## Dubuqi Note 安全说明
 
