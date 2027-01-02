@@ -343,19 +343,19 @@
       "url": "https://github.com/viechang/dubuqi-note-extension/issues"
     },
     "dist": {
-      "shasum": "0e27bb180f0ea49ccf9f152faa361e0c9a0ae1ed",
-      "tarball": "https://registry.npmjs.org/@viechang/extension-milkdown/-/extension-milkdown-2.0.0.tgz",
-      "fileCount": 10,
-      "integrity": "sha512-mWjvjR1AiZkB1ctXb+b6kYkomZ/PF0rFoO/odlY28y6vlNdZK4WOkzWJ4dHUKn3A8IbjoabPUdedNbI+0J1tlQ==",
+      "shasum": "a041b724d1ab199b9c71edd71f49e53b36479bde",
+      "tarball": "https://registry.npmjs.org/@viechang/extension-milkdown/-/extension-milkdown-2.1.0.tgz",
+      "fileCount": 12,
+      "integrity": "sha512-KuD9XXWUjyNkVAQ8ByclyPp8+VIqXAHtmAmTt7VvG/ZnUVoC7IoEAdoo/eRxJ/+HhhWNd86PF9/oSOquAdnkLg==",
       "attestations": {
-        "url": "https://registry.npmjs.org/-/npm/v1/attestations/@viechang%2fextension-milkdown@2.0.0",
+        "url": "https://registry.npmjs.org/-/npm/v1/attestations/@viechang%2fextension-milkdown@2.1.0",
         "provenance": {
           "predicateType": "https://slsa.dev/provenance/v1"
         }
       },
-      "unpackedSize": 4091268
+      "unpackedSize": 5832369
     },
-    "icon": "https://registry.dubuqi.cn/cdn/@viechang/extension-milkdown/2.0.0/icon.svg",
+    "icon": "https://registry.dubuqi.cn/cdn/@viechang/extension-milkdown/2.1.0/icon.svg",
     "main": "./main/index.js",
     "name": "@viechang/extension-milkdown",
     "style": "./main/style.css",
@@ -366,16 +366,16 @@
       "node": ">=22.12.0",
       "yank-note": ">=3.93.0"
     },
-    "gitHead": "66c85eeb0fc6ecf0db36e4965c648c9d54cf87ce",
+    "gitHead": "33360f601eeb4c4afa0ecec3e7f9ab443f9b00eb",
     "license": "AGPL-3.0",
-    "version": "2.0.0",
+    "version": "2.1.0",
     "homepage": "https://github.com/viechang/dubuqi-note-extension/tree/main/packages/extension-milkdown",
     "repository": {
       "url": "git+https://github.com/viechang/dubuqi-note-extension.git",
       "type": "git",
       "directory": "packages/extension-milkdown"
     },
-    "description": "WYSIWYG Markdown Editor",
+    "description": "WYSIWYG Markdown editor based on Milkdown 8, with formula, table and source-switch support",
     "directories": {},
     "displayName": "Milkdown",
     "maintainers": [
@@ -390,13 +390,26 @@
     "publishConfig": {
       "access": "public"
     },
-    "description_ZH-CN": "基于 Milkdown 的所见即所得 Markdown 编辑器",
+    "description_ZH-CN": "基于 Milkdown 8 的 Markdown 所见即所得编辑器，支持公式、表格、代码高亮与一键源码切换",
     "displayName_ZH-CN": "Milkdown 所见即所得编辑器",
-    "readmeUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-milkdown/2.0.0/README.md",
-    "changelogUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-milkdown/2.0.0/CHANGELOG.md",
+    "readmeUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-milkdown/2.1.0/README.md",
+    "changelogUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-milkdown/2.1.0/CHANGELOG.md",
     "origin": "registry"
   },
   {
+    "name": "@viechang/extension-drawio",
+    "version": "2.8.1",
+    "author": {
+      "name": "Dubuqi Note"
+    },
+    "license": "AGPL-3.0",
+    "maintainers": [
+      {
+        "name": "viechang",
+        "email": "viechang@foxmail.com"
+      }
+    ],
+    "homepage": "https://github.com/viechang/dubuqi-note-extension/tree/main/packages/extension-drawio",
     "bugs": {
       "url": "https://github.com/viechang/dubuqi-note-extension/issues"
     },
@@ -415,19 +428,12 @@
     },
     "icon": "https://registry.dubuqi.cn/cdn/@viechang/extension-drawio/2.8.1/icon.svg",
     "main": "./main/index.js",
-    "name": "@viechang/extension-drawio",
     "style": "./main/style.css",
-    "author": {
-      "name": "Dubuqi Note"
-    },
     "engines": {
       "node": ">=22.12.0",
       "yank-note": ">=3.93.0"
     },
     "gitHead": "c04a206e85fb0ded90e80b943c279ebe8a0b93d7",
-    "license": "AGPL-3.0",
-    "version": "2.8.1",
-    "homepage": "https://github.com/viechang/dubuqi-note-extension/tree/main/packages/extension-drawio",
     "repository": {
       "url": "git+https://github.com/viechang/dubuqi-note-extension.git",
       "type": "git",
@@ -436,12 +442,6 @@
     "description": "Draw.io diagram editor integration",
     "directories": {},
     "displayName": "Drawio",
-    "maintainers": [
-      {
-        "name": "viechang",
-        "email": "viechang@foxmail.com"
-      }
-    ],
     "publishConfig": {
       "access": "public"
     },
