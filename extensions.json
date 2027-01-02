@@ -3,27 +3,27 @@
   "registry": [
     {
       "id": "@viechang/extension-univer",
-      "version": "1.0.3"
+      "version": "1.0.4"
     },
     {
       "id": "@viechang/extension-sublime-merge",
-      "version": "1.6.2"
+      "version": "1.6.3"
     },
     {
       "id": "@viechang/extension-spellchecker",
-      "version": "1.0.10"
+      "version": "1.0.11"
     },
     {
       "id": "@viechang/extension-reveal-js",
-      "version": "1.10.2"
+      "version": "1.10.3"
     },
     {
       "id": "@viechang/extension-repl",
-      "version": "1.4.2"
+      "version": "1.4.3"
     },
     {
       "id": "@viechang/extension-background",
-      "version": "1.1.0"
+      "version": "1.1.1"
     },
     {
       "id": "@viechang/extension-milkdown",
@@ -31,31 +31,31 @@
     },
     {
       "id": "@viechang/extension-drawio",
-      "version": "2.8.1"
+      "version": "2.8.2"
     },
     {
       "id": "@viechang/extension-excalidraw",
-      "version": "1.8.0"
+      "version": "1.8.1"
     },
     {
       "id": "@viechang/extension-git-push",
-      "version": "1.6.0"
+      "version": "1.6.1"
     },
     {
       "id": "@viechang/extension-kroki",
-      "version": "1.3.0"
+      "version": "1.3.1"
     },
     {
       "id": "@viechang/extension-markmap",
-      "version": "1.9.0"
+      "version": "1.9.1"
     },
     {
       "id": "@viechang/extension-openai",
-      "version": "1.8.0"
+      "version": "1.8.1"
     },
     {
       "id": "@viechang/extension-snippet",
-      "version": "1.1.0"
+      "version": "1.1.1"
     }
   ]
 }
