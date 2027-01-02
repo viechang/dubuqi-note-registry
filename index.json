@@ -343,19 +343,19 @@
       "url": "https://github.com/viechang/dubuqi-note-extension/issues"
     },
     "dist": {
-      "shasum": "a041b724d1ab199b9c71edd71f49e53b36479bde",
-      "tarball": "https://registry.npmjs.org/@viechang/extension-milkdown/-/extension-milkdown-2.1.0.tgz",
+      "shasum": "77cf80fbb5c79e7430a7aabcff240fd17b6e8892",
+      "tarball": "https://registry.npmjs.org/@viechang/extension-milkdown/-/extension-milkdown-2.1.1.tgz",
       "fileCount": 12,
-      "integrity": "sha512-KuD9XXWUjyNkVAQ8ByclyPp8+VIqXAHtmAmTt7VvG/ZnUVoC7IoEAdoo/eRxJ/+HhhWNd86PF9/oSOquAdnkLg==",
+      "integrity": "sha512-HL38rn+3FoDLt5luG0X18Mw5TkdjqnIjqf5VGgGsRtGuAK4JusuzLWpiTfglZNdPI7iDOcgPHwZLksGdAXtZaQ==",
       "attestations": {
-        "url": "https://registry.npmjs.org/-/npm/v1/attestations/@viechang%2fextension-milkdown@2.1.0",
+        "url": "https://registry.npmjs.org/-/npm/v1/attestations/@viechang%2fextension-milkdown@2.1.1",
         "provenance": {
           "predicateType": "https://slsa.dev/provenance/v1"
         }
       },
-      "unpackedSize": 5832369
+      "unpackedSize": 5833507
     },
-    "icon": "https://registry.dubuqi.cn/cdn/@viechang/extension-milkdown/2.1.0/icon.svg",
+    "icon": "https://registry.dubuqi.cn/cdn/@viechang/extension-milkdown/2.1.1/icon.svg",
     "main": "./main/index.js",
     "name": "@viechang/extension-milkdown",
     "style": "./main/style.css",
@@ -366,9 +366,9 @@
       "node": ">=22.12.0",
       "yank-note": ">=3.93.0"
     },
-    "gitHead": "33360f601eeb4c4afa0ecec3e7f9ab443f9b00eb",
+    "gitHead": "b0ebc8ffbae6c1d2b3ac79cb3dfb8b55639de216",
     "license": "AGPL-3.0",
-    "version": "2.1.0",
+    "version": "2.1.1",
     "homepage": "https://github.com/viechang/dubuqi-note-extension/tree/main/packages/extension-milkdown",
     "repository": {
       "url": "git+https://github.com/viechang/dubuqi-note-extension.git",
@@ -392,8 +392,8 @@
     },
     "description_ZH-CN": "基于 Milkdown 8 的 Markdown 所见即所得编辑器，支持公式、表格、代码高亮与一键源码切换",
     "displayName_ZH-CN": "Milkdown 所见即所得编辑器",
-    "readmeUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-milkdown/2.1.0/README.md",
-    "changelogUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-milkdown/2.1.0/CHANGELOG.md",
+    "readmeUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-milkdown/2.1.1/README.md",
+    "changelogUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-milkdown/2.1.1/CHANGELOG.md",
     "origin": "registry"
   },
   {

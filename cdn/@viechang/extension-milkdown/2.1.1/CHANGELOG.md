@@ -1,3 +1,9 @@
+# 2.1.1 (2027-01-02)
+
+### 修复（由纳入宿主测试体系的深度 E2E 捕获）
+- **修复光标在段落/标题文本中间点击「块级公式」报 `No valid insertion point for math_block` 且无反应的问题**：`prosemirror-transform` 的 `insertPoint` 仅在光标紧贴父节点首尾时返回位置；改用 `tr.replaceSelectionWith` 自动拆分当前 textblock 并在合法 block 层级插入（配 `doc.check()` 校验与 `insertPoint`/文末兜底），新增 `src/math-insert.ts` 纯函数与多光标位置单测。
+- **修复顶部工具栏「源码编辑」按钮漏同步隐藏 Monaco 导致旧稿覆盖风险**：原按钮直接 `switchEditor` 未经过 `performSwitch` 的 `syncHiddenDefaultEditor`；现提取公共纯函数 `syncDefaultMonacoContent`，工具栏按钮在切换前先同步隐藏 Monaco、切换后再做一次 nextTick+延时兜底同步，与 API/快捷键切换路径保持完全一致。
+
 # 2.1.0 (2027-01-02)
 
 ### 新增入口与插件简介说明
