@@ -289,34 +289,40 @@
       "url": "https://github.com/viechang/dubuqi-note-extension/issues"
     },
     "dist": {
-      "shasum": "0e17ce8cf0d246f6d6e8faa1ebfd8a2a4dd95269",
-      "tarball": "https://registry.npmjs.org/@viechang/extension-background/-/extension-background-1.0.4.tgz",
-      "integrity": "sha512-lEbdANbECteN1r4TpWk3vj7e3/CZZx8pxkDP/BXvYL7186l0wjqhgpGTSTglqHNEpvkjYGwrxu22OzjV3v5lBg==",
+      "shasum": "cfb98ba63fb20d5c0e97234541a2333f67820074",
+      "tarball": "https://registry.npmjs.org/@viechang/extension-background/-/extension-background-1.1.0.tgz",
       "fileCount": 7,
-      "unpackedSize": 9328
+      "integrity": "sha512-r5e5k0awjKH3C5X1k8/wwnkPmCS0DXgtDlOvDltZgePIRtszXCvYExPG34YcW93HR/NdJtuvPYuu1VHqTYk3Ng==",
+      "attestations": {
+        "url": "https://registry.npmjs.org/-/npm/v1/attestations/@viechang%2fextension-background@1.1.0",
+        "provenance": {
+          "predicateType": "https://slsa.dev/provenance/v1"
+        }
+      },
+      "unpackedSize": 17259
     },
-    "icon": "https://registry.dubuqi.cn/cdn/@viechang/extension-background/1.0.4/icon.svg",
+    "icon": "https://registry.dubuqi.cn/cdn/@viechang/extension-background/1.1.0/icon.svg",
     "main": "./dist/index.js",
     "name": "@viechang/extension-background",
     "author": {
       "name": "Mirion"
     },
     "engines": {
-      "node": ">=18.20.2",
+      "node": ">=22.12.0",
       "yank-note": ">=3.93.0"
     },
-    "gitHead": "21c1df6b1ba9eaf24aa1e0f394e40ae46364513b",
+    "gitHead": "66c85eeb0fc6ecf0db36e4965c648c9d54cf87ce",
     "license": "MIT",
-    "version": "1.0.4",
+    "version": "1.1.0",
     "homepage": "https://github.com/viechang/dubuqi-note-extension/tree/main/packages/extension-background",
     "repository": {
       "url": "git+https://github.com/viechang/dubuqi-note-extension.git",
       "type": "git",
       "directory": "packages/extension-background"
     },
-    "description": "Set custom background image for Dubuqi Note (P3 CSP adapted)",
+    "description": "Set a local or HTTPS image as Dubuqi Note background",
     "directories": {},
-    "displayName": "自定义背景",
+    "displayName": "Custom Background",
     "maintainers": [
       {
         "name": "viechang",
@@ -326,10 +332,10 @@
     "publishConfig": {
       "access": "public"
     },
-    "description_ZH-CN": "把 Dubuqi Note 背景设为喜欢的图片（适配 P3 严格安全策略）",
+    "description_ZH-CN": "将本地图片或 HTTPS 图片设为 Dubuqi Note 界面背景",
     "displayName_ZH-CN": "自定义背景",
-    "readmeUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-background/1.0.4/README.md",
-    "changelogUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-background/1.0.4/CHANGELOG.md",
+    "readmeUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-background/1.1.0/README.md",
+    "changelogUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-background/1.1.0/CHANGELOG.md",
     "origin": "registry"
   },
   {
@@ -337,13 +343,19 @@
       "url": "https://github.com/viechang/dubuqi-note-extension/issues"
     },
     "dist": {
-      "shasum": "c99a796cf2871c647a9f55bb39daa0f3dfcdca76",
-      "tarball": "https://registry.npmjs.org/@viechang/extension-milkdown/-/extension-milkdown-1.2.3.tgz",
-      "integrity": "sha512-SIMnqFOJ9Npg0SItoaVu288yGhksZXkimsmAhx6V8ekR7Ppv5ZEnGPNrkqnyUdivuaOp5/s6azlbE78tltgDVw==",
-      "fileCount": 11,
-      "unpackedSize": 6778929
+      "shasum": "0e27bb180f0ea49ccf9f152faa361e0c9a0ae1ed",
+      "tarball": "https://registry.npmjs.org/@viechang/extension-milkdown/-/extension-milkdown-2.0.0.tgz",
+      "fileCount": 10,
+      "integrity": "sha512-mWjvjR1AiZkB1ctXb+b6kYkomZ/PF0rFoO/odlY28y6vlNdZK4WOkzWJ4dHUKn3A8IbjoabPUdedNbI+0J1tlQ==",
+      "attestations": {
+        "url": "https://registry.npmjs.org/-/npm/v1/attestations/@viechang%2fextension-milkdown@2.0.0",
+        "provenance": {
+          "predicateType": "https://slsa.dev/provenance/v1"
+        }
+      },
+      "unpackedSize": 4091268
     },
-    "icon": "https://registry.dubuqi.cn/cdn/@viechang/extension-milkdown/1.2.3/icon.svg",
+    "icon": "https://registry.dubuqi.cn/cdn/@viechang/extension-milkdown/2.0.0/icon.svg",
     "main": "./main/index.js",
     "name": "@viechang/extension-milkdown",
     "style": "./main/style.css",
@@ -351,12 +363,12 @@
       "name": "Dubuqi Note"
     },
     "engines": {
-      "node": ">=18.20.2",
-      "yank-note": "^3.43.0"
+      "node": ">=22.12.0",
+      "yank-note": ">=3.93.0"
     },
-    "gitHead": "21c1df6b1ba9eaf24aa1e0f394e40ae46364513b",
+    "gitHead": "66c85eeb0fc6ecf0db36e4965c648c9d54cf87ce",
     "license": "AGPL-3.0",
-    "version": "1.2.3",
+    "version": "2.0.0",
     "homepage": "https://github.com/viechang/dubuqi-note-extension/tree/main/packages/extension-milkdown",
     "repository": {
       "url": "git+https://github.com/viechang/dubuqi-note-extension.git",
@@ -378,10 +390,10 @@
     "publishConfig": {
       "access": "public"
     },
-    "description_ZH-CN": "所见即所得的 Markdown 编辑器",
-    "displayName_ZH-CN": "Milkdown",
-    "readmeUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-milkdown/1.2.3/README.md",
-    "changelogUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-milkdown/1.2.3/CHANGELOG.md",
+    "description_ZH-CN": "基于 Milkdown 的所见即所得 Markdown 编辑器",
+    "displayName_ZH-CN": "Milkdown 所见即所得编辑器",
+    "readmeUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-milkdown/2.0.0/README.md",
+    "changelogUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-milkdown/2.0.0/CHANGELOG.md",
     "origin": "registry"
   },
   {
@@ -389,13 +401,19 @@
       "url": "https://github.com/viechang/dubuqi-note-extension/issues"
     },
     "dist": {
-      "shasum": "db1d85a6726e558b2030e34db4388f8c55611766",
-      "tarball": "https://registry.npmjs.org/@viechang/extension-drawio/-/extension-drawio-2.7.1.tgz",
-      "integrity": "sha512-0AJuavXk129jJ1+F2H/QXBBUZeL0sLF4bq/QAaMgAVhBY3Y5f1N1xoAyhoqcxO/XyCyMR9KXuOrmBWAM71sTAQ==",
-      "fileCount": 3423,
-      "unpackedSize": 154201402
+      "shasum": "c2f2a593d497f7c8ff6027b0ee8f3d190a855db6",
+      "tarball": "https://registry.npmjs.org/@viechang/extension-drawio/-/extension-drawio-2.8.1.tgz",
+      "fileCount": 3309,
+      "integrity": "sha512-xvWIesWnslTRJ/KC1YSYCBiWOYXhm7nu6qrSz+qZlNzRoFt+a1WjhP02EhCTuC91va6syUiNv87Y5L081ofPlA==",
+      "attestations": {
+        "url": "https://registry.npmjs.org/-/npm/v1/attestations/@viechang%2fextension-drawio@2.8.1",
+        "provenance": {
+          "predicateType": "https://slsa.dev/provenance/v1"
+        }
+      },
+      "unpackedSize": 141766859
     },
-    "icon": "https://registry.dubuqi.cn/cdn/@viechang/extension-drawio/2.7.1/icon.svg",
+    "icon": "https://registry.dubuqi.cn/cdn/@viechang/extension-drawio/2.8.1/icon.svg",
     "main": "./main/index.js",
     "name": "@viechang/extension-drawio",
     "style": "./main/style.css",
@@ -403,12 +421,12 @@
       "name": "Dubuqi Note"
     },
     "engines": {
-      "node": ">=18.20.2",
-      "yank-note": "^3.66.0"
+      "node": ">=22.12.0",
+      "yank-note": ">=3.93.0"
     },
-    "gitHead": "21c1df6b1ba9eaf24aa1e0f394e40ae46364513b",
+    "gitHead": "c04a206e85fb0ded90e80b943c279ebe8a0b93d7",
     "license": "AGPL-3.0",
-    "version": "2.7.1",
+    "version": "2.8.1",
     "homepage": "https://github.com/viechang/dubuqi-note-extension/tree/main/packages/extension-drawio",
     "repository": {
       "url": "git+https://github.com/viechang/dubuqi-note-extension.git",
@@ -427,10 +445,10 @@
     "publishConfig": {
       "access": "public"
     },
-    "description_ZH-CN": "Draw.io 流程图编辑器集成",
-    "displayName_ZH-CN": "Drawio",
-    "readmeUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-drawio/2.7.1/README.md",
-    "changelogUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-drawio/2.7.1/CHANGELOG.md",
+    "description_ZH-CN": "Draw.io 流程图编辑器与 Markdown 预览集成",
+    "displayName_ZH-CN": "Drawio 流程图",
+    "readmeUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-drawio/2.8.1/README.md",
+    "changelogUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-drawio/2.8.1/CHANGELOG.md",
     "origin": "registry"
   },
   {
@@ -438,32 +456,39 @@
       "url": "https://github.com/viechang/dubuqi-note-extension/issues"
     },
     "dist": {
-      "shasum": "5dbbb6eee61e9de7b77ba570837d1831355458cd",
-      "tarball": "https://registry.npmjs.org/@viechang/extension-excalidraw/-/extension-excalidraw-1.7.5.tgz",
-      "integrity": "sha512-frRlHEzwuBWzPayh7gky+eHTJK358vVo55hpyd4HwZgyMvI0NIDrNl/djs+A0h1BhZ5p9N7oE9EOLwrJQAwENw==",
-      "fileCount": 70,
-      "unpackedSize": 5697644
+      "shasum": "b10f76b7bf3416516ffc6a28cf82155e387e84cc",
+      "tarball": "https://registry.npmjs.org/@viechang/extension-excalidraw/-/extension-excalidraw-1.8.0.tgz",
+      "fileCount": 393,
+      "integrity": "sha512-mQEe+9FWIiWx8pWmUCA0OK9ZIFI02Y491rV1qg0WzgB0FuQSGfyAdsrshajQbgzvQMmVIIB3vkWFG4PlajSAcQ==",
+      "attestations": {
+        "url": "https://registry.npmjs.org/-/npm/v1/attestations/@viechang%2fextension-excalidraw@1.8.0",
+        "provenance": {
+          "predicateType": "https://slsa.dev/provenance/v1"
+        }
+      },
+      "unpackedSize": 22723130
     },
-    "icon": "https://registry.dubuqi.cn/cdn/@viechang/extension-excalidraw/1.7.5/icon.png",
+    "icon": "https://registry.dubuqi.cn/cdn/@viechang/extension-excalidraw/1.8.0/icon.png",
     "main": "./main/index.js",
     "name": "@viechang/extension-excalidraw",
+    "style": "./main/style.css",
     "author": {
       "name": "Dubuqi Note"
     },
     "engines": {
-      "node": ">=18.20.2",
-      "yank-note": "^3.66.0"
+      "node": ">=22.12.0",
+      "yank-note": ">=3.93.0"
     },
-    "gitHead": "21c1df6b1ba9eaf24aa1e0f394e40ae46364513b",
+    "gitHead": "66c85eeb0fc6ecf0db36e4965c648c9d54cf87ce",
     "license": "AGPL-3.0",
-    "version": "1.7.5",
+    "version": "1.8.0",
     "homepage": "https://github.com/viechang/dubuqi-note-extension/tree/main/packages/extension-excalidraw",
     "repository": {
       "url": "git+https://github.com/viechang/dubuqi-note-extension.git",
       "type": "git",
       "directory": "packages/extension-excalidraw"
     },
-    "description": "Excalidraw integration",
+    "description": "Hand-drawn style diagram editor integration",
     "directories": {},
     "displayName": "Excalidraw",
     "maintainers": [
@@ -478,10 +503,10 @@
     "publishConfig": {
       "access": "public"
     },
-    "description_ZH-CN": "手绘风格绘图集成",
-    "displayName_ZH-CN": "Excalidraw",
-    "readmeUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-excalidraw/1.7.5/README.md",
-    "changelogUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-excalidraw/1.7.5/CHANGELOG.md",
+    "description_ZH-CN": "手绘风格绘图编辑器与本地文件集成",
+    "displayName_ZH-CN": "Excalidraw 手绘图",
+    "readmeUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-excalidraw/1.8.0/README.md",
+    "changelogUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-excalidraw/1.8.0/CHANGELOG.md",
     "origin": "registry"
   },
   {
@@ -489,25 +514,31 @@
       "url": "https://github.com/viechang/dubuqi-note-extension/issues"
     },
     "dist": {
-      "shasum": "a45d1a7d6d413162dfc031dd7982782e7fc58606",
-      "tarball": "https://registry.npmjs.org/@viechang/extension-git-push/-/extension-git-push-1.5.1.tgz",
-      "integrity": "sha512-EMFkfKLUBBftK+ogbFPtV+5jQI4LXwiGYxBPxV01fxOTe7sQfxFUO9waQkNNLN5HpxDZMs1crZr00q7PCY1eTw==",
+      "shasum": "fee2e0ae877397f8e00cc618531879314fe6c6e5",
+      "tarball": "https://registry.npmjs.org/@viechang/extension-git-push/-/extension-git-push-1.6.0.tgz",
       "fileCount": 7,
-      "unpackedSize": 63218
+      "integrity": "sha512-nPRwy9NtBCUSamkMFXAZ2XcCZ4Hr+X+5GpfLg1WkmwH0TGq+DGre/WDPfsmUSC4EDWYrUgeOjGceRkobvFYgwQ==",
+      "attestations": {
+        "url": "https://registry.npmjs.org/-/npm/v1/attestations/@viechang%2fextension-git-push@1.6.0",
+        "provenance": {
+          "predicateType": "https://slsa.dev/provenance/v1"
+        }
+      },
+      "unpackedSize": 71668
     },
-    "icon": "https://registry.dubuqi.cn/cdn/@viechang/extension-git-push/1.5.1/icon.png",
+    "icon": "https://registry.dubuqi.cn/cdn/@viechang/extension-git-push/1.6.0/icon.png",
     "main": "./dist/index.js",
     "name": "@viechang/extension-git-push",
     "author": {
       "name": "Dubuqi Note"
     },
     "engines": {
-      "node": ">=18.20.2",
-      "yank-note": "^3.66.0"
+      "node": ">=22.12.0",
+      "yank-note": ">=3.93.0"
     },
-    "gitHead": "21c1df6b1ba9eaf24aa1e0f394e40ae46364513b",
+    "gitHead": "66c85eeb0fc6ecf0db36e4965c648c9d54cf87ce",
     "license": "AGPL-3.0",
-    "version": "1.5.1",
+    "version": "1.6.0",
     "homepage": "https://github.com/viechang/dubuqi-note-extension/tree/main/packages/extension-git-push",
     "repository": {
       "url": "git+https://github.com/viechang/dubuqi-note-extension.git",
@@ -529,10 +560,10 @@
     "publishConfig": {
       "access": "public"
     },
-    "description_ZH-CN": "运行 Git 提交并推送到远程仓库。",
+    "description_ZH-CN": "在当前仓库目录运行 Git 提交、推送与拉取",
     "displayName_ZH-CN": "Git 推送",
-    "readmeUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-git-push/1.5.1/README.md",
-    "changelogUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-git-push/1.5.1/CHANGELOG.md",
+    "readmeUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-git-push/1.6.0/README.md",
+    "changelogUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-git-push/1.6.0/CHANGELOG.md",
     "origin": "registry"
   },
   {
@@ -540,25 +571,32 @@
       "url": "https://github.com/viechang/dubuqi-note-extension/issues"
     },
     "dist": {
-      "shasum": "9ef339a40d543d923aa3b3de397081cf33c36bc7",
-      "tarball": "https://registry.npmjs.org/@viechang/extension-kroki/-/extension-kroki-1.2.1.tgz",
-      "integrity": "sha512-VQydW59Bv0qb7m5j3RCrpjZXEZq4Fh30bAs2K8I+H2qca3n6QRBPa4X1El/ALJV1tU+vVgnr2FmjyGO0oeKTlA==",
-      "fileCount": 7,
-      "unpackedSize": 52792
+      "shasum": "e8a202f3cc8b2a599fd21a4b82adbfde2e2efb10",
+      "tarball": "https://registry.npmjs.org/@viechang/extension-kroki/-/extension-kroki-1.3.0.tgz",
+      "fileCount": 8,
+      "integrity": "sha512-fnpcrLbfF8Hdtv5wQqKnYXHckdN3ExmhPb3wgoH+xjMQqiYlwlBILmipLbSzBtGQ4giryPLrGvYQ+CfAoX1nmg==",
+      "attestations": {
+        "url": "https://registry.npmjs.org/-/npm/v1/attestations/@viechang%2fextension-kroki@1.3.0",
+        "provenance": {
+          "predicateType": "https://slsa.dev/provenance/v1"
+        }
+      },
+      "unpackedSize": 58664
     },
-    "icon": "https://registry.dubuqi.cn/cdn/@viechang/extension-kroki/1.2.1/icon.svg",
+    "icon": "https://registry.dubuqi.cn/cdn/@viechang/extension-kroki/1.3.0/icon.svg",
     "main": "./dist/index.js",
     "name": "@viechang/extension-kroki",
+    "style": "./dist/style.css",
     "author": {
       "name": "Dubuqi Note"
     },
     "engines": {
-      "node": ">=18.20.2",
-      "yank-note": "^3.66.0"
+      "node": ">=22.12.0",
+      "yank-note": ">=3.93.0"
     },
-    "gitHead": "21c1df6b1ba9eaf24aa1e0f394e40ae46364513b",
+    "gitHead": "66c85eeb0fc6ecf0db36e4965c648c9d54cf87ce",
     "license": "AGPL-3.0",
-    "version": "1.2.1",
+    "version": "1.3.0",
     "homepage": "https://github.com/viechang/dubuqi-note-extension/tree/main/packages/extension-kroki",
     "repository": {
       "url": "git+https://github.com/viechang/dubuqi-note-extension.git",
@@ -580,10 +618,10 @@
     "publishConfig": {
       "access": "public"
     },
-    "description_ZH-CN": "Kroki 图表集成",
-    "displayName_ZH-CN": "Kroki",
-    "readmeUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-kroki/1.2.1/README.md",
-    "changelogUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-kroki/1.2.1/CHANGELOG.md",
+    "description_ZH-CN": "通过 Kroki 服务渲染 PlantUML、Mermaid、D2 等多种图表",
+    "displayName_ZH-CN": "Kroki 图表",
+    "readmeUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-kroki/1.3.0/README.md",
+    "changelogUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-kroki/1.3.0/CHANGELOG.md",
     "origin": "registry"
   },
   {
@@ -591,13 +629,19 @@
       "url": "https://github.com/viechang/dubuqi-note-extension/issues"
     },
     "dist": {
-      "shasum": "d85b9a03c6fc691b2105d97a781a731a3cac7725",
-      "tarball": "https://registry.npmjs.org/@viechang/extension-markmap/-/extension-markmap-1.8.1.tgz",
-      "integrity": "sha512-ajIopvvlhnRC0EsL7vPxV3trxzQRXA9FCvVMz0N30SJ36io0VTiXsXhqwwlHuhcOLJ3F5b23DVUh1LtqQgC3Cw==",
-      "fileCount": 13,
-      "unpackedSize": 1164005
+      "shasum": "04ae255ba8073a2a6499aad3130996ab71f32689",
+      "tarball": "https://registry.npmjs.org/@viechang/extension-markmap/-/extension-markmap-1.9.0.tgz",
+      "fileCount": 38,
+      "integrity": "sha512-pRowrdk6B5Rl6Orq7/xXo/BwLFPHak4CdlO3qozqCzRKG8EUz7M8r5fGeuKkD8o432An1xs4S06l2NZk/x0C1g==",
+      "attestations": {
+        "url": "https://registry.npmjs.org/-/npm/v1/attestations/@viechang%2fextension-markmap@1.9.0",
+        "provenance": {
+          "predicateType": "https://slsa.dev/provenance/v1"
+        }
+      },
+      "unpackedSize": 1761945
     },
-    "icon": "https://registry.dubuqi.cn/cdn/@viechang/extension-markmap/1.8.1/icon.png",
+    "icon": "https://registry.dubuqi.cn/cdn/@viechang/extension-markmap/1.9.0/icon.png",
     "main": "./dist/index.js",
     "name": "@viechang/extension-markmap",
     "style": "./dist/style.css",
@@ -605,12 +649,12 @@
       "name": "Dubuqi Note"
     },
     "engines": {
-      "node": ">=18.20.2",
-      "yank-note": "^3.72.1"
+      "node": ">=22.12.0",
+      "yank-note": ">=3.93.0"
     },
-    "gitHead": "21c1df6b1ba9eaf24aa1e0f394e40ae46364513b",
+    "gitHead": "66c85eeb0fc6ecf0db36e4965c648c9d54cf87ce",
     "license": "AGPL-3.0",
-    "version": "1.8.1",
+    "version": "1.9.0",
     "homepage": "https://github.com/viechang/dubuqi-note-extension/tree/main/packages/extension-markmap",
     "repository": {
       "url": "git+https://github.com/viechang/dubuqi-note-extension.git",
@@ -632,10 +676,10 @@
     "publishConfig": {
       "access": "public"
     },
-    "description_ZH-CN": "基于 markmap 的思维导图集成",
-    "displayName_ZH-CN": "思维导图",
-    "readmeUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-markmap/1.8.1/README.md",
-    "changelogUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-markmap/1.8.1/CHANGELOG.md",
+    "description_ZH-CN": "基于 Markmap 的列表与代码块思维导图渲染",
+    "displayName_ZH-CN": "Markmap 思维导图",
+    "readmeUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-markmap/1.9.0/README.md",
+    "changelogUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-markmap/1.9.0/CHANGELOG.md",
     "origin": "registry"
   },
   {
@@ -643,13 +687,19 @@
       "url": "https://github.com/viechang/dubuqi-note-extension/issues"
     },
     "dist": {
-      "shasum": "06925fe8b6fab687a47b1df727d5084bf00a940c",
-      "tarball": "https://registry.npmjs.org/@viechang/extension-openai/-/extension-openai-1.7.3.tgz",
-      "integrity": "sha512-Ov5j2e/MlRKtvTqqNoyRKnq6epItkAxu3URGuPNIC8YRTyerpNuPD870ZbtztM2bwrVoXhtoRG+FnUtnoewb2A==",
+      "shasum": "97a87b7ba77b57135f28d9aa3d54c4a8e6651b36",
+      "tarball": "https://registry.npmjs.org/@viechang/extension-openai/-/extension-openai-1.8.0.tgz",
       "fileCount": 8,
-      "unpackedSize": 65473
+      "integrity": "sha512-1vYLT7MceSl+rvWQiD3Ce84cdrJduAfXwY/0AAybeqzb6TMVhT5M9H0ArbkgCZzhl1s/4D4bsIV0xcwm71WgQg==",
+      "attestations": {
+        "url": "https://registry.npmjs.org/-/npm/v1/attestations/@viechang%2fextension-openai@1.8.0",
+        "provenance": {
+          "predicateType": "https://slsa.dev/provenance/v1"
+        }
+      },
+      "unpackedSize": 101111
     },
-    "icon": "https://registry.dubuqi.cn/cdn/@viechang/extension-openai/1.7.3/icon.svg",
+    "icon": "https://registry.dubuqi.cn/cdn/@viechang/extension-openai/1.8.0/icon.svg",
     "main": "./dist/index.js",
     "name": "@viechang/extension-openai",
     "style": "./dist/style.css",
@@ -657,21 +707,21 @@
       "name": "Dubuqi Note"
     },
     "engines": {
-      "node": ">=18.20.2",
-      "yank-note": "^3.58.0"
+      "node": ">=22.12.0",
+      "yank-note": ">=3.93.0"
     },
-    "gitHead": "21c1df6b1ba9eaf24aa1e0f394e40ae46364513b",
+    "gitHead": "66c85eeb0fc6ecf0db36e4965c648c9d54cf87ce",
     "license": "AGPL-3.0",
-    "version": "1.7.3",
+    "version": "1.8.0",
     "homepage": "https://github.com/viechang/dubuqi-note-extension/tree/main/packages/extension-openai",
     "repository": {
       "url": "git+https://github.com/viechang/dubuqi-note-extension.git",
       "type": "git",
       "directory": "packages/extension-openai"
     },
-    "description": "Your AI writing assistant (proxyFetch adapted)",
+    "description": "OpenAI-compatible AI writing assistant (Chat / Edit / Completion)",
     "directories": {},
-    "displayName": "OpenAI",
+    "displayName": "OpenAI Assistant",
     "maintainers": [
       {
         "name": "viechang",
@@ -684,10 +734,10 @@
     "publishConfig": {
       "access": "public"
     },
-    "description_ZH-CN": "你的人工智能写作助手（适配新版代理与业务头隔离）",
-    "displayName_ZH-CN": "OpenAI",
-    "readmeUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-openai/1.7.3/README.md",
-    "changelogUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-openai/1.7.3/CHANGELOG.md",
+    "description_ZH-CN": "支持 Chat、改写编辑与代码/文本补全的 OpenAI 兼容 AI 写作助手",
+    "displayName_ZH-CN": "OpenAI 写作助手",
+    "readmeUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-openai/1.8.0/README.md",
+    "changelogUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-openai/1.8.0/CHANGELOG.md",
     "origin": "registry"
   },
   {
@@ -695,13 +745,19 @@
       "url": "https://github.com/viechang/dubuqi-note-extension/issues"
     },
     "dist": {
-      "shasum": "ba31c294e7c119ef31022d67ac778a68242aa716",
-      "tarball": "https://registry.npmjs.org/@viechang/extension-snippet/-/extension-snippet-1.0.4.tgz",
-      "integrity": "sha512-H3OWN4qJW8vS1EhenfusMqNQZO5zTl0Uhy+tZStfXB6XW7sjW7ouAmitXE7fphG8cksnghzZIPC1SY8wWv+sGQ==",
+      "shasum": "3288f1c159b2c7c04520ae81f044c77cd0362950",
+      "tarball": "https://registry.npmjs.org/@viechang/extension-snippet/-/extension-snippet-1.1.0.tgz",
       "fileCount": 8,
-      "unpackedSize": 10023
+      "integrity": "sha512-axq/CGLtwsTT8jCXDAysd97Ztjdg6jiMpb+knzJMYF9xf9m5xrBydP1uqrRALpC2ChoPNnkF7WGL4MGgi3Q/Xw==",
+      "attestations": {
+        "url": "https://registry.npmjs.org/-/npm/v1/attestations/@viechang%2fextension-snippet@1.1.0",
+        "provenance": {
+          "predicateType": "https://slsa.dev/provenance/v1"
+        }
+      },
+      "unpackedSize": 27599
     },
-    "icon": "https://registry.dubuqi.cn/cdn/@viechang/extension-snippet/1.0.4/icon.png",
+    "icon": "https://registry.dubuqi.cn/cdn/@viechang/extension-snippet/1.1.0/icon.png",
     "main": "./dist/index.js",
     "name": "@viechang/extension-snippet",
     "style": "./dist/style.css",
@@ -709,12 +765,12 @@
       "name": "zhyipeng"
     },
     "engines": {
-      "node": ">=18.20.2",
-      "yank-note": ">=3.48.0"
+      "node": ">=22.12.0",
+      "yank-note": ">=3.93.0"
     },
-    "gitHead": "21c1df6b1ba9eaf24aa1e0f394e40ae46364513b",
+    "gitHead": "66c85eeb0fc6ecf0db36e4965c648c9d54cf87ce",
     "license": "MIT",
-    "version": "1.0.4",
+    "version": "1.1.0",
     "homepage": "https://github.com/viechang/dubuqi-note-extension/tree/main/packages/extension-snippet",
     "repository": {
       "url": "git+https://github.com/viechang/dubuqi-note-extension.git",
@@ -733,10 +789,10 @@
     "publishConfig": {
       "access": "public"
     },
-    "description_ZH-CN": "快速输入文本片段",
+    "description_ZH-CN": "管理文本片段并通过触发词快速输入",
     "displayName_ZH-CN": "文本片段",
-    "readmeUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-snippet/1.0.4/README.md",
-    "changelogUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-snippet/1.0.4/CHANGELOG.md",
+    "readmeUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-snippet/1.1.0/README.md",
+    "changelogUrl": "https://registry.dubuqi.cn/cdn/@viechang/extension-snippet/1.1.0/CHANGELOG.md",
     "origin": "registry"
   }
 ]

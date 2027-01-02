@@ -1,0 +1,26 @@
+# 2.0.0 (2027-01-02)
+
+> 本次为编辑器内核大版本升级：`editor/` 从沿用上游 1.2.2 预构建产物改为基于 **Milkdown 8.0.0（`@milkdown/kit`）** 源码全新构建。
+
+### 核心引擎升级：Milkdown v6/v7 预构建 → Milkdown `8.0.0`
+
+- **依赖更新**：改用官方统一包 `@milkdown/kit@8.0.0` 与 `@milkdown/theme-nord@8.0.0`（替代旧版分散的 `@milkdown/core@6/7`、`plugin-menu@6.5.4`、`plugin-diagram@7.7.0`、已停止维护的 `@fontsource/roboto` 与 `material-icons` 字体包——新主题直接用系统字体栈，彻底消除字体 CDN/图标字体负担）。
+- **从源码全量构建编辑器**（`src/editor.ts` → `editor/index.js` IIFE 自带全部运行依赖，`external: []`，样式合并为 `editor/style.css`，KaTeX woff2 字体输出到 `editor/assets/` 本地同源加载）：
+  - 内置 `commonmark`、`gfm`、`frontmatter`（官方 v8 YAML frontmatter 插件替代旧手写隐藏 yaml 节点，frontmatter 内容读写保留更完整）、`clipboard`、`emoji`、`history`、`indent`（按宿主 `editor.tab-size` 配置空格缩进）、`trailing`、`cursor`、`upload`；
+  - 富组件：`codeBlockComponent`（内置 CodeMirror 6 代码块编辑体验，并通过 `@codemirror/language-data` 注入语言列表——v8 默认 `languages` 为空数组，已补齐语言搜索）、`linkTooltipPlugin`（链接悬停/编辑提示）。
+- **离线数学公式支持**：Milkdown 官方 `@milkdown/plugin-math` 停留在 v7（peer 锁 `core ^7.2`）不兼容 v8，本包在 `src/math-plugin.ts` 使用 v8 原生 `$remark` / `$nodeSchema` 和最新 `remark-math@6.0.0` + `katex@0.19.8` 实现了数学插件：支持 `$...$` / `$$...$$` 解析渲染与 Markdown 无损回写，`throwOnError: false` 防止半截公式抛错打断编辑器；工具栏提供「行内公式 / 块级公式」插入按钮，双击公式弹出宿主 Modal 直接编辑 LaTeX 内容。
+
+### 修复严重的数据保存与光标体验问题
+
+- **接入宿主保存保护（修复切走文档丢稿风险）**：旧版自定义编辑器没有实现 `getIsDirty`，宿主 `DOC_PRE_ENSURE_CURRENT_FILE_SAVED` 会把它当成「永远干净」直接切走文档！现已在 `main.ts` 实现 `getIsDirty` 并在编辑器内维护 `currentFile.status` 脏状态，切换文档时正确弹出宿主原生保存确认框。
+- **显式保存零防抖丢字**：旧版仅依靠 `listenerCtx.markdownUpdated` 回写 `currentContent`（有防抖延迟）再触发 `triggerSave()`，快速输入后立即按 Ctrl+S 会丢最后几百毫秒的字符；现在保存前直接通过 Milkdown 宏 `getMarkdown()` 从当前实例同步取出最新 Markdown 再调 `ctx.editor.triggerSave()`，同时支持编辑器内 `Ctrl/Cmd + S` 捕获拦截与工具栏「保存」按钮。
+- **修复每次自动保存后光标丢失与滚动跳顶**：旧版 `watch(() => ctx.store.state.currentFile)` 监听整个对象引用，保存成功后宿主更新文件状态对象导致每次都 `editor.destroy()` 重建并 `window.scrollTo(0, 0)`。现在通过纯函数 `shouldReloadEditor`（`src/milkdown-core.ts`，配单测）只在「文件 URI 切换」或「真正的外部内容变更」时重建实例，普通保存状态刷新保持当前编辑器与光标/滚动位置不变，并为异步创建/销毁加上单调序号防并发竞态。
+- **真机 E2E 抓出并根治装载假脏与重载回环、公式插入位置非法**：
+  - Milkdown 初次挂载也会回调一次 `markdownUpdated`，且序列化规范化文本与磁盘原文长度/格式不同；叠加 `markStoreDirty` 替换 `currentFile` 对象引用（触发宿主隐藏 Monaco 的 `changeFile`）与 `watch(() => [repo, path, content])` 返回新数组字面量导致的重复回调，会出现「打开即误标脏、插入节点后编辑器被误判为外部变更而重建回旧内容」。现用 ProseMirror `doc.eq(instanceInitialDoc)` 过滤初次装载与纯选区变化，`file.status` 原地响应式修改，拆分原始字符串 watch 并引入 `loadedFileContent` 外部变更判据（打开不脏、自动保存不重载、外部改盘仍可重载）。
+  - 工具栏行内/块级公式插入改用 schema 节点 + `@milkdown/kit/prose/transform` 的 `insertPoint` 计算合法插入位置后直接插入（替代 `pos=-1` 传给 `insertPos` 导致 `tr.replace` 抛 RangeError 的写法），并把 `message` 监听正确挂在 iframe 自身的 `window` 上。
+
+### 架构、离线相对图片与安全
+
+- **不再依赖 `embed-boot.js` 和模块顶层 `globalThis.ctx`**：`editor/index.js` 在初始化函数内按需读取 `window.parent.ctx`（trusted `/embed/` 同源上下文），外层 `CustomEditor.vue` 仅注入一个外链 `<script src>` + 一个 `<link>`，严格满足 `/embed/` `script-src 'self'`。
+- **相对路径图片正确显示且不污染源文本**：新增自定义 `image` NodeView（`src/image-node-view.ts`）只在展示 DOM 上将相对路径解析为宿主附件 URL（`ctx.base.getAttachmentURL`），ProseMirror 文档中的 `src` 保持用户原相对路径，导出/保存的 Markdown 保持干净相对路径。
+- **UI 与工程规范**：外层新增简洁工具栏（状态提示、行内/块级公式插入、保存、一键切换到原生 Markdown「源码编辑」、扩展管理），样式全部走宿主语义 token；四语言 i18n（`en`/`zh-CN`/`zh-TW`/`ru`）；Vite `8.4.6`（Rolldown）、TypeScript `7.1.2`（`strict` + `noImplicitAny`、零显式 `any` 双检查）、`@types/node` `26.6.12`；保留 `requirements.premium: true`。
